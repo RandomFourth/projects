@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:51:07+00:00",
+ "generated_at": "2026-11-29T03:54:32+00:00",
  "tcgcsv_updated": "2026-11-28T20:04:19+0000",
  "sets": [
   {
@@ -17,12 +17,12 @@
      "url": "https://www.tcgplayer.com/product/706138",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/706138_200w.jpg",
      "current": {
-      "market": 111.33,
+      "market": 111.84,
       "low": 107.0,
       "mid": 134.95,
       "high": 394.95,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:53+00:00"
      },
      "history": {
       "annual": [
@@ -385,20 +385,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 112.0,
-        "q": 619,
+        "m": 111.56,
+        "q": 654,
         "lo": 88.0,
         "hi": 116.86
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 153.54,
-        "q": 26,
-        "lo": 138.41,
-        "hi": 154.78
-       },
        {
         "d": "2026-08-31",
         "m": 153.3,
@@ -597,14 +590,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 111.41,
-        "q": 393,
+        "m": 111.31,
+        "q": 427,
         "lo": 88.0,
         "hi": 115.43
+       },
+       {
+        "d": "2026-11-26",
+        "m": 111.31,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -613,12 +613,12 @@
      "url": "https://www.tcgplayer.com/product/706142",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/706142_200w.jpg",
      "current": {
-      "market": 413.36,
+      "market": 408.05,
       "low": 385.4,
       "mid": 470.0,
       "high": 999.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:53+00:00"
      },
      "history": {
       "annual": [
@@ -981,20 +981,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 413.36,
-        "q": 330,
+        "m": 408.05,
+        "q": 341,
         "lo": 371.99,
         "hi": 447.99
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 699.37,
-        "q": 13,
-        "lo": 699.32,
-        "hi": 699.75
-       },
        {
         "d": "2026-08-31",
         "m": 699.37,
@@ -1193,14 +1186,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 413.05,
-        "q": 215,
+        "m": 410.23,
+        "q": 227,
         "lo": 377.0,
         "hi": 442.99
+       },
+       {
+        "d": "2026-11-26",
+        "m": 410.23,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
@@ -1220,12 +1220,12 @@
      "url": "https://www.tcgplayer.com/product/692980",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/692980_200w.jpg",
      "current": {
-      "market": 119.12,
+      "market": 119.26,
       "low": 118.11,
       "mid": 141.75,
       "high": 298.98,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:53+00:00"
      },
      "history": {
       "annual": [
@@ -1582,26 +1582,19 @@
        {
         "d": "2026-11-09",
         "m": 109.52,
-        "q": 327,
+        "q": 326,
         "lo": 93.0,
         "hi": 120.25
        },
        {
         "d": "2026-11-16",
-        "m": 119.1,
-        "q": 407,
+        "m": 119.26,
+        "q": 439,
         "lo": 92.01,
         "hi": 129.33
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 147.69,
-        "q": 83,
-        "lo": 142.85,
-        "hi": 148.88
-       },
        {
         "d": "2026-08-31",
         "m": 147.33,
@@ -1787,7 +1780,7 @@
        {
         "d": "2026-11-17",
         "m": 109.49,
-        "q": 159,
+        "q": 158,
         "lo": 93.0,
         "hi": 109.95
        },
@@ -1800,14 +1793,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 116.39,
-        "q": 299,
+        "m": 116.44,
+        "q": 330,
         "lo": 92.01,
         "hi": 129.33
+       },
+       {
+        "d": "2026-11-26",
+        "m": 116.44,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -1816,12 +1816,12 @@
      "url": "https://www.tcgplayer.com/product/692983",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/692983_200w.jpg",
      "current": {
-      "market": 394.3,
+      "market": 394.42,
       "low": 379.94,
       "mid": 469.0,
       "high": 1999.95,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:53+00:00"
      },
      "history": {
       "annual": [
@@ -2184,20 +2184,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 394.51,
-        "q": 202,
+        "m": 394.22,
+        "q": 213,
         "lo": 350.0,
         "hi": 399.99
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 532.55,
-        "q": 21,
-        "lo": 530.48,
-        "hi": 559.99
-       },
        {
         "d": "2026-08-31",
         "m": 531.24,
@@ -2396,14 +2389,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 384.84,
-        "q": 174,
+        "m": 384.88,
+        "q": 185,
         "lo": 350.0,
         "hi": 399.99
+       },
+       {
+        "d": "2026-11-26",
+        "m": 384.88,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
@@ -2423,12 +2423,12 @@
      "url": "https://www.tcgplayer.com/product/692960",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/692960_200w.jpg",
      "current": {
-      "market": 137.26,
+      "market": 136.29,
       "low": 125.0,
       "mid": 179.88,
       "high": 9999.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:53+00:00"
      },
      "history": {
       "annual": [
@@ -2791,20 +2791,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 137.26,
-        "q": 236,
+        "m": 136.29,
+        "q": 267,
         "lo": 114.99,
         "hi": 138.99
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 175.62,
-        "q": 245,
-        "lo": 160.66,
-        "hi": 192.99
-       },
        {
         "d": "2026-08-31",
         "m": 166.79,
@@ -3003,14 +2996,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 134.78,
-        "q": 191,
+        "m": 134.46,
+        "q": 222,
         "lo": 114.99,
         "hi": 138.99
+       },
+       {
+        "d": "2026-11-26",
+        "m": 134.46,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -3019,12 +3019,12 @@
      "url": "https://www.tcgplayer.com/product/692963",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/692963_200w.jpg",
      "current": {
-      "market": 605.42,
+      "market": 609.52,
       "low": 600.0,
       "mid": 875.0,
       "high": 3000.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:53+00:00"
      },
      "history": {
       "annual": [
@@ -3387,20 +3387,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 605.42,
-        "q": 200,
+        "m": 609.52,
+        "q": 210,
         "lo": 524.0,
         "hi": 687.99
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 808.69,
-        "q": 72,
-        "lo": 790.0,
-        "hi": 887.0
-       },
        {
         "d": "2026-08-31",
         "m": 805.34,
@@ -3599,14 +3592,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 585.55,
-        "q": 161,
+        "m": 586.92,
+        "q": 171,
         "lo": 524.0,
         "hi": 687.99
+       },
+       {
+        "d": "2026-11-26",
+        "m": 586.92,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
@@ -3626,12 +3626,12 @@
      "url": "https://www.tcgplayer.com/product/675603",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/675603_200w.jpg",
      "current": {
-      "market": 102.97,
+      "market": 102.06,
       "low": 95.0,
       "mid": 140.0,
       "high": 374.07,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:53+00:00"
      },
      "history": {
       "annual": [
@@ -3994,20 +3994,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 103.02,
-        "q": 316,
+        "m": 102.46,
+        "q": 326,
         "lo": 84.99,
         "hi": 110.0
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 115.21,
-        "q": 78,
-        "lo": 100.0,
-        "hi": 116.97
-       },
        {
         "d": "2026-08-31",
         "m": 110.21,
@@ -4206,14 +4199,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 101.8,
-        "q": 151,
+        "m": 101.61,
+        "q": 161,
         "lo": 84.99,
         "hi": 110.0
+       },
+       {
+        "d": "2026-11-26",
+        "m": 101.61,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -4222,12 +4222,12 @@
      "url": "https://www.tcgplayer.com/product/675606",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/675606_200w.jpg",
      "current": {
-      "market": 430.8,
+      "market": 431.89,
       "low": 424.86,
       "mid": 549.99,
       "high": 1795.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -4590,20 +4590,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 430.8,
-        "q": 75,
+        "m": 431.62,
+        "q": 78,
         "lo": 376.19,
         "hi": 461.67
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 477.31,
-        "q": 9,
-        "lo": 492.0,
-        "hi": 497.99
-       },
        {
         "d": "2026-08-31",
         "m": 480.62,
@@ -4802,14 +4795,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 418.03,
-        "q": 65,
+        "m": 418.39,
+        "q": 70,
         "lo": 376.19,
         "hi": 461.67
+       },
+       {
+        "d": "2026-11-26",
+        "m": 418.39,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
@@ -4829,12 +4829,12 @@
      "url": "https://www.tcgplayer.com/product/675555",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/675555_200w.jpg",
      "current": {
-      "market": 146.72,
+      "market": 147.73,
       "low": 137.82,
       "mid": 162.0,
       "high": 351.14,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -5197,20 +5197,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 147.01,
-        "q": 116,
+        "m": 147.73,
+        "q": 124,
         "lo": 136.01,
         "hi": 150.99
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 140.78,
-        "q": 25,
-        "lo": 130.0,
-        "hi": 144.99
-       },
        {
         "d": "2026-08-31",
         "m": 137.81,
@@ -5409,14 +5402,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 144.56,
-        "q": 100,
+        "m": 144.9,
+        "q": 107,
         "lo": 136.01,
         "hi": 150.99
+       },
+       {
+        "d": "2026-11-26",
+        "m": 144.9,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -5425,12 +5425,12 @@
      "url": "https://www.tcgplayer.com/product/675558",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/675558_200w.jpg",
      "current": {
-      "market": 508.57,
+      "market": 511.73,
       "low": 500.0,
       "mid": 599.99,
       "high": 9999.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -5793,20 +5793,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 508.57,
-        "q": 41,
+        "m": 511.73,
+        "q": 44,
         "lo": 474.0,
         "hi": 560.29
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 513.11,
-        "q": 9,
-        "lo": 499.49,
-        "hi": 539.95
-       },
        {
         "d": "2026-08-31",
         "m": 511.76,
@@ -6005,14 +5998,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 500.7,
-        "q": 34,
+        "m": 501.75,
+        "q": 37,
         "lo": 480.01,
         "hi": 560.29
+       },
+       {
+        "d": "2026-11-26",
+        "m": 501.75,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
@@ -6032,12 +6032,12 @@
      "url": "https://www.tcgplayer.com/product/657849",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/657849_200w.jpg",
      "current": {
-      "market": 109.05,
+      "market": 109.18,
       "low": 101.22,
       "mid": 145.0,
       "high": 9999.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -6400,20 +6400,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 109.05,
-        "q": 63,
+        "m": 109.18,
+        "q": 68,
         "lo": 99.99,
         "hi": 115.99
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 113.08,
-        "q": 16,
-        "lo": 95.96,
-        "hi": 124.96
-       },
        {
         "d": "2026-08-31",
         "m": 115.7,
@@ -6612,14 +6605,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 107.53,
-        "q": 48,
+        "m": 107.57,
+        "q": 53,
         "lo": 101.85,
         "hi": 115.99
+       },
+       {
+        "d": "2026-11-26",
+        "m": 107.57,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -6628,12 +6628,12 @@
      "url": "https://www.tcgplayer.com/product/657852",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/657852_200w.jpg",
      "current": {
-      "market": 460.5,
+      "market": 463.5,
       "low": 449.99,
       "mid": 534.94,
       "high": 1599.99,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -6996,20 +6996,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 460.5,
-        "q": 33,
+        "m": 462.3,
+        "q": 37,
         "lo": 437.0,
         "hi": 490.34
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 438.78,
-        "q": 4,
-        "lo": 433.99,
-        "hi": 439.98
-       },
        {
         "d": "2026-08-31",
         "m": 437.88,
@@ -7208,14 +7201,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 457.82,
-        "q": 20,
-        "lo": 451.65,
-        "hi": 468.94
+        "m": 458.18,
+        "q": 22,
+        "lo": 449.99,
+        "hi": 466.99
+       },
+       {
+        "d": "2026-11-26",
+        "m": 458.18,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
@@ -7235,12 +7235,12 @@
      "url": "https://www.tcgplayer.com/product/656312",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/656312_200w.jpg",
      "current": {
-      "market": 110.11,
+      "market": 111.26,
       "low": 104.0,
       "mid": 149.92,
       "high": 9999.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -7603,20 +7603,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 110.11,
-        "q": 229,
+        "m": 111.26,
+        "q": 234,
         "lo": 88.0,
         "hi": 115.0
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 109.41,
-        "q": 241,
-        "lo": 101.44,
-        "hi": 119.99
-       },
        {
         "d": "2026-08-31",
         "m": 114.87,
@@ -7815,14 +7808,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 106.65,
-        "q": 166,
+        "m": 107.03,
+        "q": 171,
         "lo": 88.0,
         "hi": 115.0
+       },
+       {
+        "d": "2026-11-26",
+        "m": 107.03,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -7831,12 +7831,12 @@
      "url": "https://www.tcgplayer.com/product/656322",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/656322_200w.jpg",
      "current": {
-      "market": 408.42,
+      "market": 411.31,
       "low": 420.0,
       "mid": 499.99,
       "high": 1501.99,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -8199,20 +8199,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 408.42,
-        "q": 34,
+        "m": 411.31,
+        "q": 38,
         "lo": 372.5,
         "hi": 421.5
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 416.97,
-        "q": 9,
-        "lo": 406.99,
-        "hi": 433.33
-       },
        {
         "d": "2026-08-31",
         "m": 418.27,
@@ -8411,14 +8404,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 406.5,
-        "q": 30,
+        "m": 407.46,
+        "q": 34,
         "lo": 372.5,
         "hi": 421.5
+       },
+       {
+        "d": "2026-11-26",
+        "m": 407.46,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
@@ -8438,12 +8438,12 @@
      "url": "https://www.tcgplayer.com/product/648643",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/648643_200w.jpg",
      "current": {
-      "market": 122.46,
+      "market": 121.96,
       "low": 121.86,
       "mid": 155.5,
       "high": 999.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -8806,20 +8806,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 122.47,
-        "q": 137,
+        "m": 121.96,
+        "q": 144,
         "lo": 116.0,
         "hi": 134.98
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 126.57,
-        "q": 21,
-        "lo": 117.0,
-        "hi": 127.0
-       },
        {
         "d": "2026-08-31",
         "m": 126.49,
@@ -9018,14 +9011,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 124.37,
-        "q": 125,
+        "m": 124.2,
+        "q": 132,
         "lo": 116.0,
         "hi": 134.0
+       },
+       {
+        "d": "2026-11-26",
+        "m": 124.2,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -9034,12 +9034,12 @@
      "url": "https://www.tcgplayer.com/product/648650",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/648650_200w.jpg",
      "current": {
-      "market": 491.75,
+      "market": 494.83,
       "low": 449.99,
       "mid": 587.69,
       "high": 1500.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -9402,20 +9402,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 491.75,
-        "q": 39,
+        "m": 494.83,
+        "q": 43,
         "lo": 454.75,
         "hi": 499.0
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 469.63,
-        "q": 8,
-        "lo": 338.02,
-        "hi": 502.49
-       },
        {
         "d": "2026-08-31",
         "m": 464.14,
@@ -9614,14 +9607,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 490.48,
-        "q": 29,
+        "m": 491.51,
+        "q": 33,
         "lo": 454.75,
         "hi": 499.0
+       },
+       {
+        "d": "2026-11-26",
+        "m": 491.51,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
@@ -9641,12 +9641,12 @@
      "url": "https://www.tcgplayer.com/product/621107",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/621107_200w.jpg",
      "current": {
-      "market": 111.69,
+      "market": 111.41,
       "low": 106.3,
       "mid": 149.98,
       "high": 500.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:50+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -10009,20 +10009,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 111.66,
-        "q": 53,
-        "lo": 109.98,
+        "m": 111.53,
+        "q": 58,
+        "lo": 109.0,
         "hi": 118.03
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 133.37,
-        "q": 19,
-        "lo": 132.76,
-        "hi": 134.95
-       },
        {
         "d": "2026-08-31",
         "m": 133.42,
@@ -10221,14 +10214,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 112.09,
-        "q": 40,
-        "lo": 109.98,
+        "m": 112.0,
+        "q": 47,
+        "lo": 108.0,
         "hi": 114.99
+       },
+       {
+        "d": "2026-11-26",
+        "m": 112.0,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -10237,12 +10237,12 @@
      "url": "https://www.tcgplayer.com/product/621110",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/621110_200w.jpg",
      "current": {
-      "market": 379.66,
+      "market": 378.74,
       "low": 371.99,
       "mid": 529.55,
       "high": 2000.0,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:51+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -10605,20 +10605,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 379.66,
-        "q": 38,
+        "m": 378.74,
+        "q": 45,
         "lo": 350.0,
         "hi": 386.0
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 423.95,
-        "q": 12,
-        "lo": 406.99,
-        "hi": 429.69
-       },
        {
         "d": "2026-08-31",
         "m": 418.0,
@@ -10817,14 +10810,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 380.36,
-        "q": 28,
-        "lo": 371.99,
+        "m": 380.04,
+        "q": 35,
+        "lo": 365.0,
         "hi": 381.99
+       },
+       {
+        "d": "2026-11-26",
+        "m": 380.04,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
@@ -10844,12 +10844,12 @@
      "url": "https://www.tcgplayer.com/product/619674",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/619674_200w.jpg",
      "current": {
-      "market": 193.64,
+      "market": 193.86,
       "low": 182.0,
       "mid": 209.69,
       "high": 301.99,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:51+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -11212,20 +11212,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 193.64,
-        "q": 268,
+        "m": 193.86,
+        "q": 282,
         "lo": 165.0,
         "hi": 200.0
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 180.35,
-        "q": 29,
-        "lo": 164.99,
-        "hi": 185.0
-       },
        {
         "d": "2026-08-31",
         "m": 177.79,
@@ -11424,14 +11417,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 189.38,
-        "q": 110,
+        "m": 189.34,
+        "q": 123,
         "lo": 179.19,
         "hi": 199.68
+       },
+       {
+        "d": "2026-11-26",
+        "m": 189.34,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     },
     "collector": {
@@ -11440,12 +11440,12 @@
      "url": "https://www.tcgplayer.com/product/619672",
      "image": "https://tcgplayer-cdn.tcgplayer.com/product/619672_200w.jpg",
      "current": {
-      "market": 716.63,
+      "market": 718.27,
       "low": 710.0,
       "mid": 848.5,
       "high": 1835.79,
       "source": "TCGplayer",
-      "checked_at": "2026-11-28T21:51+00:00"
+      "checked_at": "2026-11-29T03:54+00:00"
      },
      "history": {
       "annual": [
@@ -11808,20 +11808,13 @@
        },
        {
         "d": "2026-11-16",
-        "m": 716.63,
-        "q": 18,
+        "m": 718.27,
+        "q": 20,
         "lo": 700.0,
         "hi": 749.0
        }
       ],
       "quarter": [
-       {
-        "d": "2026-08-28",
-        "m": 729.17,
-        "q": 3,
-        "lo": 719.99,
-        "hi": 731.0
-       },
        {
         "d": "2026-08-31",
         "m": 724.87,
@@ -12020,14 +12013,21 @@
        },
        {
         "d": "2026-11-23",
-        "m": 723.76,
-        "q": 17,
+        "m": 724.31,
+        "q": 19,
         "lo": 700.0,
         "hi": 749.0
+       },
+       {
+        "d": "2026-11-26",
+        "m": 724.31,
+        "q": 0,
+        "lo": null,
+        "hi": null
        }
       ]
      },
-     "history_updated": "2026-11-28",
+     "history_updated": "2026-11-29",
      "history_error": null
     }
    }
