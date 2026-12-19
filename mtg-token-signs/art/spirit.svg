@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- night sky -->
+  <rect width="240" height="224" fill="#000"/>
+  <circle cx="190" cy="48" r="32" fill="#ff0"/>
+  <circle cx="176" cy="38" r="28" fill="#000"/>
+  <g fill="#fff">
+    <path d="M40 22 L42.4 27.6 L48 30 L42.4 32.4 L40 38 L37.6 32.4 L32 30 L37.6 27.6 Z"/>
+    <path d="M140 14 L141.8 18.2 L146 20 L141.8 21.8 L140 26 L138.2 21.8 L134 20 L138.2 18.2 Z"/>
+    <path d="M30 176 L32.1 180.9 L37 183 L32.1 185.1 L30 190 L27.9 185.1 L23 183 L27.9 180.9 Z"/>
+    <circle cx="80" cy="16" r="2.6"/>
+    <circle cx="222" cy="100" r="2.6"/>
+    <circle cx="118" cy="200" r="2.6"/>
+    <circle cx="20" cy="80" r="2.6"/>
+  </g>
+  <!-- trailing wisps -->
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round">
+    <path d="M176 112 C192 116 206 126 216 140"/>
+    <path d="M150 196 C168 204 186 208 204 214"/>
+  </g>
+  <!-- glow -->
+  <g fill="#ff0" stroke="#ff0" stroke-width="12" stroke-linejoin="round">
+    <path d="M96 40 C120 40 136 56 136 78 C136 96 146 108 162 118 C182 130 198 146 212 168 C200 164 192 166 186 172 C196 182 202 194 206 208 C186 200 168 186 150 176 C132 166 116 162 100 158 C78 154 60 136 58 110 C56 70 72 40 96 40 Z"/>
+    <path d="M78 126 C62 122 44 114 26 102 C40 120 54 132 72 142 Z"/>
+    <path d="M86 148 C70 150 52 152 34 160 C50 164 68 164 92 158 Z"/>
+  </g>
+  <!-- spirit -->
+  <g fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round">
+    <path d="M78 126 C62 122 44 114 26 102 C40 120 54 132 72 142 Z"/>
+    <path d="M86 148 C70 150 52 152 34 160 C50 164 68 164 92 158 Z"/>
+    <path d="M96 40 C120 40 136 56 136 78 C136 96 146 108 162 118 C182 130 198 146 212 168 C200 164 192 166 186 172 C196 182 202 194 206 208 C186 200 168 186 150 176 C132 166 116 162 100 158 C78 154 60 136 58 110 C56 70 72 40 96 40 Z"/>
+  </g>
+  <path d="M136 132 C156 144 170 156 182 176" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <!-- hollow face -->
+  <ellipse cx="82" cy="80" rx="8" ry="11" fill="#000"/>
+  <ellipse cx="108" cy="78" rx="8" ry="11" fill="#000"/>
+  <ellipse cx="96" cy="112" rx="7" ry="10" fill="#000"/>
+</svg>

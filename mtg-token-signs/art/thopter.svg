@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- red sun -->
+  <circle cx="124" cy="98" r="74" fill="#f00"/>
+  <!-- clouds below -->
+  <path d="M14 210 C8 196 24 186 36 192 C40 176 66 174 72 190 C84 184 100 194 94 210 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M146 214 C140 200 156 190 168 196 C172 182 196 180 202 196 C214 192 228 202 222 214 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- far wing -->
+  <path d="M134 104 L206 24 C204 42 202 54 194 62 C190 72 182 78 172 82 C166 90 158 94 148 98 C142 102 136 104 126 104 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M132 104 L194 62 M132 104 L172 82 M132 104 L150 97" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <path d="M134 104 L206 24" stroke="#000" stroke-width="10" stroke-linecap="round"/>
+  <path d="M134 104 L206 24" stroke="#ff0" stroke-width="4" stroke-linecap="round"/>
+  <!-- near wing -->
+  <path d="M108 104 L34 24 C36 42 38 54 46 62 C50 72 58 78 68 82 C74 90 82 94 92 98 C98 102 104 104 116 104 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M110 104 L46 62 M110 104 L68 82 M110 104 L92 97" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <path d="M108 104 L34 24" stroke="#000" stroke-width="10" stroke-linecap="round"/>
+  <path d="M108 104 L34 24" stroke="#ff0" stroke-width="4" stroke-linecap="round"/>
+  <!-- flap marks -->
+  <path d="M20 44 C14 52 14 62 20 70 M222 44 C228 52 228 62 222 70" fill="none" stroke="#000" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- legs -->
+  <path d="M98 140 L92 164 M92 164 l-8 6 M92 164 l2 9 M132 142 L134 166 M134 166 l-6 7 M134 166 l7 6" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- tail fins -->
+  <path d="M170 116 L204 98 L198 122 L206 144 L170 132 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M178 124 L200 122" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M52 124 C54 108 78 100 108 100 C138 100 162 106 180 116 C186 120 186 128 180 132 C160 142 134 146 106 144 C76 142 54 138 52 124 Z" fill="#ff0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M98 102 C94 114 94 130 98 142 M156 106 C152 116 152 130 156 139" fill="none" stroke="#000" stroke-width="3"/>
+  <!-- beak -->
+  <path d="M54 117 L28 124 L54 131 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- eye -->
+  <circle cx="74" cy="119" r="10" fill="#f00" stroke="#000" stroke-width="4"/>
+  <circle cx="71" cy="116" r="3" fill="#fff"/>
+  <!-- gear -->
+  <path d="M141.3 125.0 L145.0 128.2 L143.6 131.2 L138.7 130.4 L135.9 132.9 L136.3 137.9 L133.1 139.0 L130.3 134.9 L126.5 134.8 L123.3 138.5 L120.3 137.1 L121.1 132.2 L118.6 129.4 L113.6 129.8 L112.5 126.6 L116.6 123.8 L116.7 120.0 L113.0 116.8 L114.4 113.8 L119.3 114.6 L122.1 112.1 L121.7 107.1 L124.9 106.0 L127.7 110.1 L131.5 110.2 L134.7 106.5 L137.7 107.9 L136.9 112.8 L139.4 115.6 L144.4 115.2 L145.5 118.4 L141.4 121.2 Z" fill="#f00" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="129" cy="122.5" r="4.5" fill="#000"/>
+  <!-- rivets -->
+  <g fill="#000">
+    <circle cx="108" cy="110" r="2.4"/><circle cx="108" cy="134" r="2.4"/>
+    <circle cx="148" cy="112" r="2.4"/><circle cx="148" cy="134" r="2.4"/>
+    <circle cx="168" cy="118" r="2.4"/><circle cx="168" cy="130" r="2.4"/>
+  </g>
+</svg>

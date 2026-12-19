@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- compass rays -->
+  <circle cx="120" cy="114" r="100" fill="none" stroke="#f00" stroke-width="200" stroke-dasharray="13.09 39.27"/>
+  <!-- shadow -->
+  <path d="M40 200 Q120 188 204 200 Q120 212 40 200 Z" fill="#000"/>
+  <!-- sheet -->
+  <path d="M44 44 C80 36 100 52 120 44 C140 36 164 50 196 42 V182 C164 190 140 176 120 184 C100 192 80 176 44 184 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- rolled ends -->
+  <rect x="28" y="36" width="22" height="156" rx="11" fill="#ff0" stroke="#000" stroke-width="4"/>
+  <path d="M39 48 V180" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <rect x="190" y="34" width="22" height="156" rx="11" fill="#ff0" stroke="#000" stroke-width="4"/>
+  <path d="M201 46 V178" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <!-- mountains -->
+  <path d="M58 106 L76 74 L94 106 Z" fill="#000"/>
+  <path d="M70 85 L76 74 L82 85 L79 83 L76 88 L73 83 Z" fill="#fff"/>
+  <path d="M82 106 L104 66 L126 106 Z" fill="#000"/>
+  <path d="M97 79 L104 66 L111 79 L107 76 L104 82 L101 76 Z" fill="#fff"/>
+  <!-- trees -->
+  <g fill="#000">
+    <path d="M62 146 l8 -16 l8 16 z M69 146 h2 v6 h-2 z"/>
+    <path d="M78 156 l8 -16 l8 16 z M85 156 h2 v6 h-2 z"/>
+    <path d="M60 168 l8 -16 l8 16 z M67 168 h2 v6 h-2 z"/>
+  </g>
+  <!-- trail -->
+  <path d="M84 176 C104 168 98 140 122 136 C146 132 140 112 160 100" fill="none" stroke="#f00" stroke-width="5" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <circle cx="84" cy="176" r="5" fill="#f00" stroke="#000" stroke-width="2.5"/>
+  <!-- the X -->
+  <path d="M158 80 l20 20 M178 80 l-20 20" stroke="#000" stroke-width="11" stroke-linecap="round"/>
+  <path d="M158 80 l20 20 M178 80 l-20 20" stroke="#f00" stroke-width="5" stroke-linecap="round"/>
+  <!-- compass star -->
+  <path d="M164 130 L169 148 L184 152 L169 156 L164 174 L159 156 L144 152 L159 148 Z" fill="#ff0" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M164 130 L169 148 L164 152 Z M184 152 L169 156 L164 152 Z M164 174 L159 156 L164 152 Z M144 152 L159 148 L164 152 Z" fill="#000"/>
+  <circle cx="164" cy="152" r="3" fill="#fff" stroke="#000" stroke-width="2.5"/>
+</svg>

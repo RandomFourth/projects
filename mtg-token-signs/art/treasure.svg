@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- sunburst: a fat dashed circle makes the wedges -->
+  <circle cx="120" cy="112" r="100" fill="none" stroke="#ff0" stroke-width="200" stroke-dasharray="26.18 26.18"/>
+  <circle cx="120" cy="112" r="74" fill="#fff"/>
+  <!-- ground shadow -->
+  <ellipse cx="120" cy="200" rx="92" ry="12" fill="#000"/>
+  <!-- open lid, inside -->
+  <path d="M52 118 L66 66 H174 L188 118 Z" fill="#000" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M66 66 H174 L178 80 H62 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- coin pile -->
+  <path d="M52 124 C60 102 80 92 96 100 C106 84 136 82 146 96 C162 88 184 100 188 124 Z" fill="#ff0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#ff0" stroke="#000" stroke-width="3">
+    <ellipse cx="78" cy="108" rx="11" ry="6"/>
+    <ellipse cx="100" cy="112" rx="11" ry="6"/>
+    <ellipse cx="160" cy="106" rx="11" ry="6"/>
+    <ellipse cx="140" cy="114" rx="11" ry="6"/>
+    <ellipse cx="170" cy="118" rx="10" ry="5"/>
+    <ellipse cx="66" cy="120" rx="10" ry="5"/>
+  </g>
+  <!-- gem -->
+  <path d="M106 92 L114 80 H134 L142 92 L124 112 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M106 92 H142 M114 80 L120 92 L124 112 M134 80 L128 92 L124 112" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M110 92 L124 108 L116 92 Z" fill="#f00"/>
+  <!-- chest body -->
+  <rect x="48" y="120" width="144" height="76" rx="4" fill="#f00" stroke="#000" stroke-width="4"/>
+  <path d="M50 146 H190 M50 172 H190" stroke="#000" stroke-width="3"/>
+  <rect x="64" y="120" width="12" height="76" fill="#000"/>
+  <rect x="164" y="120" width="12" height="76" fill="#000"/>
+  <rect x="46" y="118" width="148" height="10" rx="3" fill="#000"/>
+  <circle cx="70" cy="140" r="2.5" fill="#ff0"/><circle cx="70" cy="164" r="2.5" fill="#ff0"/><circle cx="70" cy="186" r="2.5" fill="#ff0"/>
+  <circle cx="170" cy="140" r="2.5" fill="#ff0"/><circle cx="170" cy="164" r="2.5" fill="#ff0"/><circle cx="170" cy="186" r="2.5" fill="#ff0"/>
+  <!-- lock -->
+  <path d="M106 126 H134 V152 C134 160 126 164 120 166 C114 164 106 160 106 152 Z" fill="#ff0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="120" cy="140" r="4.5" fill="#000"/>
+  <path d="M118 142 h4 l2 12 h-8 z" fill="#000"/>
+  <!-- spilled coins -->
+  <g fill="#ff0" stroke="#000" stroke-width="3">
+    <ellipse cx="30" cy="200" rx="11" ry="6"/>
+    <ellipse cx="44" cy="208" rx="11" ry="6"/>
+    <ellipse cx="206" cy="204" rx="11" ry="6"/>
+    <ellipse cx="200" cy="194" rx="10" ry="5"/>
+  </g>
+</svg>

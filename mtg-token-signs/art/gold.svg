@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <defs>
+    <!-- one ingot: front face, top face, end face, glint -->
+    <g id="ingot">
+      <path d="M0 0 L8 -22 H52 L56 0 Z" fill="#ff0"/>
+      <path d="M8 -22 L16 -32 H60 L52 -22 Z" fill="#ff0"/>
+      <path d="M56 0 L64 -10 L60 -32 L52 -22 Z" fill="#f00"/>
+      <path d="M0 0 L8 -22 L16 -32 H60 L64 -10 L56 0 Z M8 -22 H52 L60 -32 M52 -22 L56 0" fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M20 -27 H44" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M14 -6 L18 -16" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="240" height="224" fill="#fff"/>
+  <circle cx="120" cy="104" r="86" fill="#f00"/>
+  <circle cx="120" cy="104" r="86" fill="none" stroke="#000" stroke-width="4"/>
+  <path d="M0 192 H240 V224 H0 Z" fill="#000"/>
+  <!-- bottom row -->
+  <use href="#ingot" x="36" y="194"/>
+  <use href="#ingot" x="92" y="194"/>
+  <use href="#ingot" x="148" y="194"/>
+  <!-- middle row -->
+  <use href="#ingot" x="64" y="162"/>
+  <use href="#ingot" x="120" y="162"/>
+  <!-- top -->
+  <use href="#ingot" x="92" y="130"/>
+  <!-- sparkles -->
+  <g fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round">
+    <path d="M64 40 l5 14 l14 5 l-14 5 l-5 14 l-5 -14 l-14 -5 l14 -5 z"/>
+    <path d="M178 54 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z"/>
+    <path d="M186 116 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 z"/>
+  </g>
+  <!-- loose coins -->
+  <g fill="#ff0" stroke="#000" stroke-width="3">
+    <ellipse cx="28" cy="206" rx="11" ry="5"/>
+    <ellipse cx="214" cy="210" rx="11" ry="5"/>
+  </g>
+</svg>

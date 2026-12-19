@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <rect width="240" height="224" fill="#ff0"/>
+  <!-- distant scrap heaps -->
+  <path d="M0 150 L30 120 L46 132 L70 108 L96 140 H0 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M150 140 L176 110 L194 124 L214 102 L240 128 V150 H150 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- broken sword stuck in the pile -->
+  <path d="M112 150 L100 70 L108 62 L114 72 L110 78 L122 150 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M100 150 L132 146" stroke="#000" stroke-width="10" stroke-linecap="round"/>
+  <path d="M100 150 L132 146" stroke="#f00" stroke-width="4" stroke-linecap="round"/>
+  <!-- big gear -->
+  <circle cx="74" cy="132" r="38" fill="none" stroke="#000" stroke-width="12" stroke-dasharray="9.95 9.95"/>
+  <circle cx="74" cy="132" r="33" fill="#f00" stroke="#000" stroke-width="4"/>
+  <circle cx="74" cy="132" r="13" fill="#ff0" stroke="#000" stroke-width="4"/>
+  <circle cx="74" cy="132" r="5" fill="#000"/>
+  <path d="M74 99 V119 M74 145 V165 M41 132 H61 M87 132 H107" stroke="#000" stroke-width="3"/>
+  <!-- tipped pail -->
+  <path d="M132 112 L178 96 L192 140 L148 156 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="185" cy="118" rx="9" ry="23" transform="rotate(-19 185 118)" fill="#000" stroke="#000" stroke-width="4"/>
+  <path d="M140 132 L176 120" stroke="#000" stroke-width="3"/>
+  <path d="M150 104 C140 80 170 70 180 96" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <!-- spring -->
+  <path d="M200 150 l-12 -6 l24 -6 l-24 -6 l24 -6 l-24 -6 l24 -6 l-12 -6" fill="none" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M200 150 l-12 -6 l24 -6 l-24 -6 l24 -6 l-24 -6 l24 -6 l-12 -6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- the heap -->
+  <path d="M0 224 V176 C30 158 60 160 90 162 C120 150 160 152 190 160 C210 164 228 158 240 162 V224 Z" fill="#000"/>
+  <!-- old boot -->
+  <path d="M120 196 V164 H144 V184 C160 184 172 188 172 198 V204 H120 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M120 204 H172" stroke="#fff" stroke-width="3"/>
+  <path d="M120 170 H144" stroke="#000" stroke-width="3"/>
+  <path d="M152 186 l2 -6 M160 188 l2 -6" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- bottle -->
+  <path d="M44 204 L52 176 L50 168 L58 166 L60 174 L70 204 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M52 194 H64" stroke="#000" stroke-width="3"/>
+  <!-- loose bolts -->
+  <g fill="#fff" stroke="#000" stroke-width="2.5">
+    <circle cx="96" cy="186" r="5"/><circle cx="196" cy="182" r="5"/><circle cx="212" cy="200" r="4"/>
+  </g>
+</svg>

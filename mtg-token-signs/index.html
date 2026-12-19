@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MTG token signs</title>
+<meta name="claude:search" content="A gallery of Magic: The Gathering token art cards drawn for a four-color e-paper sign in black, white, red and yellow. Pick the 4.2 inch or 2.9 inch size, filter creatures or artifacts, and save each card image or the whole set to load onto the sign. Looks like a grid of bold poster-style trading card signs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#f2f2f2);--soft:light-dark(#555,#aaa);--line:light-dark(#111,#f2f2f2);--tile:light-dark(#f3f3f3,#1d1d1d);--red:#e8000b;--yel:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--yel);color:#111;border-bottom:4px solid #111}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header .wrap{padding-block:22px 18px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;justify-content:space-between}
+h1{font:900 clamp(32px,6vw,52px)/1.05 Cinzel,serif;margin:0}
+header p{margin:6px 0 0;max-width:46ch;font-weight:500}
+.inks{display:inline-flex;gap:4px;vertical-align:-3px;margin-left:4px}
+.inks i{width:16px;height:16px;border:2px solid #111;border-radius:50%}
+.controls{display:flex;flex-wrap:wrap;gap:10px}
+.seg{display:inline-flex;border:3px solid #111;border-radius:10px;overflow:hidden;background:#fff}
+.seg button{font:800 15px Inter,sans-serif;min-height:44px;padding:0 16px;border:0;background:#fff;color:#111;cursor:pointer}
+.seg button+button{border-left:3px solid #111}
+.seg button[aria-pressed=true]{background:#111;color:var(--yel)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+main .wrap{padding-block:24px 8px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.bar b{font:800 15px Inter,sans-serif}
+.bar span{color:var(--soft);font-size:14px}
+.all{font:800 15px Inter,sans-serif;min-height:44px;padding:0 18px;border:3px solid var(--line);border-radius:10px;background:var(--red);color:#fff;cursor:pointer}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+figure{margin:0;background:var(--tile);border-radius:12px;padding:10px}
+figure img{display:block;width:100%;height:auto;image-rendering:pixelated;border:2px solid #111;border-radius:4px;background:#fff}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 2px 0}
+figcaption strong{font:700 17px Cinzel,serif;display:block;line-height:1.2}
+figcaption small{color:var(--soft);font-size:13px}
+.save{font:800 14px Inter,sans-serif;min-height:44px;min-width:72px;padding:0 14px;border:2.5px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);cursor:pointer;flex:none}
+.save[hidden],.all[hidden]{display:none}
+#msg{min-height:1.4em;font-weight:700;color:var(--red);margin:10px 0 0}
+section.how{border-top:4px solid var(--line);margin-top:28px}
+section.how .wrap{padding-block:24px 40px}
+h2{font:900 28px/1.1 Cinzel,serif;margin:0 0 16px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+li{border:3px solid var(--line);border-radius:12px;padding:14px 16px;counter-increment:s}
+li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font:900 16px Cinzel,serif;margin-bottom:8px}
+li b{display:block}
+.note{color:var(--soft);font-size:14px;margin:18px 0 0;max-width:70ch}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>MTG token signs</h1>
+      <p>Token art cards for the Santek EZ Sign, drawn only in its four inks
+        <span class="inks" aria-label="black, white, red, yellow"><i style="background:#000"></i><i style="background:#fff"></i><i style="background:#f00"></i><i style="background:#ff0"></i></span></p>
+    </div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Sign size">
+        <button id="s42" data-size="4.2" aria-pressed="true">4.2"</button>
+        <button id="s29" data-size="2.9" aria-pressed="false">2.9"</button>
+      </div>
+      <div class="seg" role="group" aria-label="Show">
+        <button id="fall" data-kind="all" aria-pressed="true">All</button>
+        <button id="fcre" data-kind="creature" aria-pressed="false">Creatures</button>
+        <button id="fart" data-kind="artifact" aria-pressed="false">Artifacts</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="bar">
+      <div><b id="count">27 cards</b> <span id="dims">400 x 300 pixels</span></div>
+      <button class="all" id="zip" hidden>Save all as ZIP</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p id="msg" role="status"></p>
+  </div>
+</main>
+
+<section class="how">
+  <div class="wrap">
+    <h2>Put one on the sign</h2>
+    <ol>
+      <li><b>Save the image</b>Tap Save under a card. On a phone without the button, press and hold the image and save it to Photos.</li>
+      <li><b>Open the EZ Sign app</b>Pick the image from your photos.</li>
+      <li><b>Keep it as is</b>If the app offers cropping, keep the whole image. Skip any dithering or photo mode: the card already uses only the sign's four inks.</li>
+      <li><b>Hold the phone on the sign</b>Keep it there until the update finishes. Santek lists about 30 seconds for the 4-color model.</li>
+    </ol>
+    <p class="note">The 2.9" files also work on the 2.13" sign, where the app scales them down. The panel has no green or blue, so green tokens get a black header with a yellow name, and colorless tokens a yellow header. All art is original; this is an unofficial fan project.</p>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+{
+  const SIZES = { '4.2': { dims: '400 x 300 pixels', wide: false }, '2.9': { dims: '384 x 168 pixels', wide: true } };
+  const COLORS = { white: 'White', black: 'Black', red: 'Red', green: 'Green', colorless: 'Colorless' };
+  const state = { size: '4.2', kind: 'all', tokens: [] };
+  let dl = null;
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const src = (t) => `signs/${state.size}in/${t.slug}.png`;
+  const label = (t) => t.kind === 'artifact' ? 'Artifact' : `${COLORS[t.color]} ${t.kind === 'artifact-creature' ? 'artifact creature' : 'creature'} ${t.pt}`;
+
+  function shown() {
+    return state.tokens.filter((t) => state.kind === 'all' || (state.kind === 'artifact' ? t.kind === 'artifact' : t.kind !== 'artifact'));
+  }
+
+  function render() {
+    const list = shown();
+    $('grid').className = 'grid' + (SIZES[state.size].wide ? ' wide' : '');
+    $('grid').innerHTML = list.map((t) => `
+      <figure>
+        <img src="${esc(src(t))}" alt="${esc(t.name)} token sign" width="${state.size === '4.2' ? 400 : 384}" height="${state.size === '4.2' ? 300 : 168}" loading="lazy">
+        <figcaption>
+          <div><strong>${esc(t.name)}</strong><small>${esc(label(t))}</small></div>
+          <button class="save" data-slug="${esc(t.slug)}" ${dl ? '' : 'hidden'}>Save</button>
+        </figcaption>
+      </figure>`).join('');
+    $('count').textContent = `${list.length} cards`;
+    $('dims').textContent = SIZES[state.size].dims;
+    $('zip').hidden = !dl || typeof JSZip === 'undefined';
+    $('zip').textContent = `Save all ${state.size}" as ZIP`;
+    document.querySelectorAll('[data-size]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.size === state.size)));
+    document.querySelectorAll('[data-kind]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.kind === state.kind)));
+  }
+
+  function say(text) { $('msg').textContent = text; }
+
+  async function saveBlob(filename, data) {
+    try {
+      await dl.save({ filename, data });
+      say('');
+    } catch (e) {
+      const code = e && e.code;
+      if (code === 'declined') say('');
+      else if (code === 'rate_limited') say('One save at a time. Try again in a moment.');
+      else if (code === 'host_unavailable') say('This app cannot save files. Open the page in a browser, or press and hold an image to save it.');
+      else say('Could not save that file. Press and hold the image to save it instead.');
+    }
+  }
+
+  async function saveOne(slug) {
+    const t = state.tokens.find((x) => x.slug === slug);
+    const r = await fetch(src(t));
+    await saveBlob(`${slug}-${state.size}in.png`, await r.blob());
+  }
+
+  async function saveZip() {
+    const btn = $('zip');
+    const old = btn.textContent;
+    btn.disabled = true;
+    const list = shown();
+    const zip = new JSZip();
+    let n = 0;
+    for (const t of list) {
+      const r = await fetch(src(t));
+      zip.file(`${t.slug}.png`, await r.arrayBuffer());
+      btn.textContent = `Packing ${++n} of ${list.length}`;
+    }
+    const blob = await zip.generateAsync({ type: 'blob' });
+    btn.textContent = old;
+    btn.disabled = false;
+    const part = state.kind === 'all' ? '' : `-${state.kind}s`;
+    await saveBlob(`token-signs-${state.size}in${part}.zip`, blob);
+  }
+
+  document.querySelectorAll('[data-size]').forEach((b) => b.addEventListener('click', () => { state.size = b.dataset.size; render(); }));
+  document.querySelectorAll('[data-kind]').forEach((b) => b.addEventListener('click', () => { state.kind = b.dataset.kind; render(); }));
+  $('grid').addEventListener('click', (e) => { const b = e.target.closest('.save'); if (b) saveOne(b.dataset.slug); });
+  $('zip').addEventListener('click', saveZip);
+
+  fetch('tokens.json').then((r) => r.json()).then((tokens) => { state.tokens = tokens; render(); })
+    .catch(() => say('Could not load the token list.'));
+
+  window.claude?.use?.('downloads').then((d) => { dl = d; if (d && state.tokens.length) render(); }).catch(() => {});
+}
+</script>
+</body>
+</html>

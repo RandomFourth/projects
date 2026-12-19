@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- night sky and full moon -->
+  <rect width="240" height="224" fill="#000"/>
+  <circle cx="120" cy="100" r="86" fill="#ff0"/>
+  <g fill="#fff">
+    <path d="M24 26 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 z"/>
+    <path d="M216 168 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 z"/>
+    <path d="M22 170 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z"/>
+    <path d="M218 20 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z"/>
+  </g>
+  <!-- neck ruff -->
+  <path d="M70 146 L60 166 L70 170 L56 192 L68 194 L50 224 H190 L172 194 L184 192 L170 170 L180 166 L170 146 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="none" stroke="#000" stroke-width="3" stroke-linecap="round">
+    <path d="M96 204 l6 12 M120 200 v14 M144 204 l-6 12"/>
+  </g>
+  <!-- head -->
+  <path d="M120 64 C134 62 146 64 156 70 L180 14 L188 92 L202 116 L188 119 L198 138 L180 139 L186 156 L152 162 C148 180 140 200 120 206 C100 200 92 180 88 162 L54 156 L60 139 L42 138 L52 119 L38 116 L52 92 L60 14 L84 70 C94 64 106 62 120 64 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- inner ears -->
+  <path d="M64 32 L80 72 L60 86 Z" fill="#f00" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M176 32 L160 72 L180 86 Z" fill="#f00" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- dark mask -->
+  <path d="M84 70 C94 64 106 62 120 64 C134 62 146 64 156 70 L186 90 L182 110 C166 102 150 104 138 114 L125 154 L115 154 L102 114 C90 104 74 102 58 110 L54 90 Z" fill="#000"/>
+  <!-- eyes -->
+  <path d="M72 92 Q92 88 110 106 Q86 110 72 92 Z" fill="#ff0" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M168 92 Q148 88 130 106 Q154 110 168 92 Z" fill="#ff0" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="96" cy="100" r="4" fill="#000"/>
+  <circle cx="144" cy="100" r="4" fill="#000"/>
+  <!-- nose and mouth -->
+  <path d="M106 160 C110 154 130 154 134 160 C132 168 126 172 120 172 C114 172 108 168 106 160 Z" fill="#000"/>
+  <path d="M100 182 L140 182 L134 194 Q120 202 106 194 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M106 182 l4 10 l4 -10 Z M126 182 l4 10 l4 -10 Z" fill="#fff"/>
+  <path d="M112 188 h16" stroke="#f00" stroke-width="3"/>
+</svg>

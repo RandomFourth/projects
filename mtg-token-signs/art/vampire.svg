@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- full moon -->
+  <circle cx="120" cy="84" r="72" fill="#ff0"/>
+  <!-- bats -->
+  <g fill="#000">
+    <path d="M30 34 q6 -8 12 -2 q4 -6 6 0 q2 -6 6 0 q6 -6 12 2 q-8 0 -10 8 q-4 -4 -8 2 q-4 -6 -8 -2 q-2 -8 -10 -8 z"/>
+    <path d="M174 22 q7 -9 14 -2 q4 -7 7 0 q3 -7 7 0 q7 -7 14 2 q-9 0 -12 9 q-4 -5 -9 2 q-5 -7 -9 -2 q-3 -9 -12 -9 z"/>
+    <path d="M188 70 q5 -6 10 -1 q3 -5 5 0 q2 -5 5 0 q5 -5 10 1 q-7 0 -8 7 q-3 -4 -7 1 q-4 -5 -7 -1 q-1 -7 -8 -7 z"/>
+  </g>
+  <!-- collar, red lining, flaring behind the head -->
+  <path d="M120 156 L50 88 C46 112 58 140 80 166 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M120 156 L190 88 C194 112 182 140 160 166 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M62 104 L104 150 M178 104 L136 150" stroke="#000" stroke-width="3"/>
+  <!-- cape -->
+  <path d="M24 224 C30 182 56 160 92 152 L120 172 L148 152 C184 160 210 182 216 224 Z" fill="#000" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- shirt front -->
+  <path d="M98 150 L120 172 L142 150 L136 224 H104 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M120 178 V224" stroke="#000" stroke-width="3"/>
+  <!-- brooch -->
+  <path d="M120 166 l10 12 l-10 12 l-10 -12 z" fill="#f00" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- neck -->
+  <path d="M108 128 V152 L120 162 L132 152 V128 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- pointed ears -->
+  <path d="M90 90 L72 70 L82 106 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 90 L168 70 L158 106 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- face -->
+  <path d="M88 84 C88 58 102 46 120 46 C138 46 152 58 152 84 C152 110 140 134 120 142 C100 134 88 110 88 84 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- slicked hair with widow's peak -->
+  <path d="M86 86 C80 54 98 36 120 36 C142 36 160 54 154 86 C150 70 142 62 132 58 L120 74 L108 58 C98 62 90 70 86 86 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- brows -->
+  <path d="M96 84 L114 92 M144 84 L126 92" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+  <!-- red eyes -->
+  <path d="M98 94 C102 90 110 92 114 98 C108 102 102 100 98 94 Z" fill="#f00" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M142 94 C138 90 130 92 126 98 C132 102 138 100 142 94 Z" fill="#f00" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- nose -->
+  <path d="M120 98 L116 114 L122 114" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- mouth and fangs -->
+  <path d="M104 122 C112 126 128 126 136 122" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <path d="M108 123 L111 133 L114 124 Z M132 123 L129 133 L126 124 Z" fill="#fff" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

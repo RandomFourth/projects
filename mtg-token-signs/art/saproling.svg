@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- sun -->
+  <circle cx="120" cy="98" r="88" fill="#ff0"/>
+  <!-- forest floor -->
+  <path d="M0 188 Q120 172 240 188 V224 H0 Z" fill="#000"/>
+  <path d="M14 190 l4 -14 l3 12 l4 -16 l3 18 Z M216 186 l4 -16 l3 14 l4 -12 l3 14 Z" fill="#000"/>
+  <!-- little mushrooms on the ground -->
+  <path d="M30 186 v-14 h6 v14 z M20 174 C20 160 46 160 46 174 Z" fill="#000"/>
+  <path d="M202 184 v-10 h5 v10 z M194 175 C194 164 215 164 215 175 Z" fill="#000"/>
+  <!-- legs -->
+  <path d="M100 168 L96 194" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+  <path d="M140 168 L144 194" stroke="#000" stroke-width="18" stroke-linecap="round"/>
+  <path d="M100 168 L96 194" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M140 168 L144 194" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="90" cy="198" rx="14" ry="7" fill="#fff" stroke="#000" stroke-width="4"/>
+  <ellipse cx="150" cy="198" rx="14" ry="7" fill="#fff" stroke="#000" stroke-width="4"/>
+  <!-- arms -->
+  <path d="M90 136 C78 142 70 150 64 160" fill="none" stroke="#000" stroke-width="16" stroke-linecap="round"/>
+  <path d="M90 136 C78 142 70 150 64 160" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M150 136 C162 140 170 132 176 120" fill="none" stroke="#000" stroke-width="16" stroke-linecap="round"/>
+  <path d="M150 136 C162 140 170 132 176 120" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <!-- body (stem) -->
+  <path d="M86 104 C78 132 82 164 100 178 C112 186 128 186 140 178 C158 164 162 132 154 104 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- face -->
+  <ellipse cx="107" cy="132" rx="6" ry="8" fill="#000"/>
+  <ellipse cx="133" cy="132" rx="6" ry="8" fill="#000"/>
+  <circle cx="109" cy="129" r="2.2" fill="#fff"/>
+  <circle cx="135" cy="129" r="2.2" fill="#fff"/>
+  <ellipse cx="96" cy="148" rx="6" ry="4" fill="#f00"/>
+  <ellipse cx="144" cy="148" rx="6" ry="4" fill="#f00"/>
+  <path d="M110 150 Q120 160 130 150" fill="none" stroke="#000" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- gills under the cap -->
+  <path d="M50 104 C74 120 166 120 190 104 C166 96 74 96 50 104 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M74 106 l6 8 M94 104 l3 10 M120 104 v11 M146 104 l-3 10 M166 106 l-6 8" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- cap -->
+  <path d="M44 106 C38 60 78 26 120 26 C162 26 202 60 196 106 C170 94 70 94 44 106 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#fff" stroke="#000" stroke-width="2.5">
+    <circle cx="84" cy="60" r="11"/>
+    <circle cx="122" cy="44" r="9"/>
+    <circle cx="158" cy="62" r="12"/>
+    <circle cx="112" cy="78" r="7"/>
+    <circle cx="66" cy="88" r="6"/>
+    <circle cx="178" cy="90" r="6"/>
+    <circle cx="142" cy="86" r="5"/>
+  </g>
+  <!-- spores -->
+  <g fill="#ff0" stroke="#000" stroke-width="2.5">
+    <circle cx="34" cy="42" r="5"/>
+    <circle cx="206" cy="30" r="4"/>
+    <circle cx="214" cy="132" r="5"/>
+    <circle cx="28" cy="120" r="4"/>
+  </g>
+</svg>

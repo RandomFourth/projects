@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- golden forest sky -->
+  <rect width="240" height="224" fill="#ff0"/>
+  <!-- pines -->
+  <g fill="#000">
+    <path d="M30 70 L50 110 H40 L60 150 H46 L68 196 H-8 L14 150 H0 L20 110 H10 Z"/>
+    <path d="M214 60 L234 100 H224 L244 140 H230 L252 188 H176 L198 140 H184 L204 100 H194 Z"/>
+    <path d="M62 120 L76 148 H69 L83 176 H41 L55 148 H48 Z"/>
+    <path d="M178 116 L192 144 H185 L199 172 H157 L171 144 H164 Z"/>
+    <rect y="186" width="240" height="38"/>
+  </g>
+  <!-- hood behind the head -->
+  <path d="M64 150 C60 90 82 34 120 30 C158 34 180 90 176 150 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M80 148 C78 96 96 50 120 46 C144 50 162 96 160 148 Z" fill="#000"/>
+  <!-- cloak and shoulders -->
+  <path d="M46 224 C50 176 74 150 120 148 C166 150 190 176 194 224 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- tunic -->
+  <path d="M96 150 L120 200 L144 150 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M74 224 L150 154" stroke="#000" stroke-width="9"/>
+  <!-- neck -->
+  <path d="M108 112 V150 L120 160 L132 150 V112 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- ears -->
+  <path d="M97 80 L54 46 L98 102 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M143 80 L186 46 L142 102 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M92 86 L68 60 M148 86 L172 60" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- face -->
+  <path d="M94 76 C94 56 106 50 120 50 C134 50 146 56 146 76 C146 100 136 120 120 122 C104 120 94 100 94 76 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- hair -->
+  <path d="M92 80 C90 52 106 42 120 42 C136 42 150 52 148 80 C140 70 130 62 122 58 C116 68 104 76 92 80 Z" fill="#000"/>
+  <!-- brows, eyes -->
+  <path d="M100 79 L115 84 M140 79 L125 84" stroke="#000" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M100 89 Q108 84 116 89 Q108 93 100 89 Z M124 89 Q132 84 140 89 Q132 93 124 89 Z" fill="#000" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- nose, mouth -->
+  <path d="M120 92 L117 104 H122" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M113 112 H127" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <!-- war paint -->
+  <path d="M98 96 L106 106 M102 94 L110 104 M142 96 L134 106 M138 94 L130 104" stroke="#f00" stroke-width="3" stroke-linecap="round"/>
+  <!-- spear -->
+  <path d="M196 46 V224" stroke="#000" stroke-width="8"/>
+  <path d="M196 46 V224" stroke="#fff" stroke-width="2.5"/>
+  <path d="M196 10 C207 22 208 38 196 52 C184 38 185 22 196 10 Z" fill="#ff0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M196 18 V46" stroke="#000" stroke-width="2.5"/>
+  <rect x="189" y="52" width="14" height="10" rx="2" fill="#f00" stroke="#000" stroke-width="3"/>
+  <!-- hand on spear -->
+  <rect x="183" y="160" width="26" height="22" rx="8" fill="#fff" stroke="#000" stroke-width="4"/>
+  <path d="M184 168 H208 M184 175 H208" stroke="#000" stroke-width="2.5"/>
+</svg>

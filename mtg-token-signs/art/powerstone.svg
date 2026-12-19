@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <rect width="240" height="224" fill="#000"/>
+  <!-- glow rays -->
+  <circle cx="120" cy="96" r="70" fill="none" stroke="#ff0" stroke-width="140" stroke-dasharray="7 20.49"/>
+  <circle cx="120" cy="96" r="62" fill="#000"/>
+  <!-- sparkles -->
+  <g fill="#fff">
+    <path d="M40 34 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 z"/>
+    <path d="M200 40 l2.5 7 l7 2.5 l-7 2.5 l-2.5 7 l-2.5 -7 l-7 -2.5 l7 -2.5 z"/>
+    <path d="M198 164 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 z"/>
+    <path d="M36 150 l2.5 7 l7 2.5 l-7 2.5 l-2.5 7 l-2.5 -7 l-7 -2.5 l7 -2.5 z"/>
+  </g>
+  <!-- crystal -->
+  <path d="M120 22 L90 58 L120 74 Z" fill="#fff"/>
+  <path d="M120 22 L150 58 L120 74 Z" fill="#ff0"/>
+  <path d="M90 58 L120 74 L120 158 L90 136 Z" fill="#ff0"/>
+  <path d="M150 58 L120 74 L120 158 L150 136 Z" fill="#fff"/>
+  <path d="M90 58 L120 74 L150 58 M120 74 V158" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M120 22 L150 58 L150 136 L120 158 L90 136 L90 58 Z" fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M100 76 L100 120" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M136 92 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#ff0" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- setting -->
+  <path d="M86 156 L92 118 L102 150 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M154 156 L148 118 L138 150 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M72 148 H168 L158 180 H82 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M80 160 H160" stroke="#000" stroke-width="3"/>
+  <g fill="#ff0" stroke="#000" stroke-width="2.5">
+    <circle cx="92" cy="170" r="4"/><circle cx="120" cy="170" r="4"/><circle cx="148" cy="170" r="4"/>
+  </g>
+  <rect x="62" y="178" width="116" height="16" rx="4" fill="#ff0" stroke="#000" stroke-width="4"/>
+  <path d="M70 186 H170" stroke="#000" stroke-width="2.5"/>
+</svg>

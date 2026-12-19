@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- falling leaves -->
+  <g fill="#ff0" stroke="#000" stroke-width="3" stroke-linejoin="round">
+    <path d="M36 34 C46 22 62 24 66 30 C62 40 48 46 36 34 Z"/>
+    <path d="M36 110 C30 96 36 84 44 82 C52 90 50 104 36 110 Z"/>
+    <path d="M196 140 C206 128 220 130 222 136 C218 146 206 150 196 140 Z"/>
+    <path d="M50 164 C58 152 72 154 74 160 C70 170 58 172 50 164 Z"/>
+  </g>
+  <path d="M38 34 L64 30 M38 108 L44 84 M198 140 L220 136 M52 164 L72 160" stroke="#000" stroke-width="2.5"/>
+  <!-- branch -->
+  <path d="M0 200 C60 192 140 196 240 186 V206 C140 214 60 214 0 218 Z" fill="#000"/>
+  <path d="M40 200 C34 186 24 178 12 176" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round"/>
+  <path d="M190 194 C200 180 214 176 226 178" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#ff0" stroke="#000" stroke-width="3" stroke-linejoin="round">
+    <path d="M12 176 C6 162 12 150 22 148 C28 158 24 170 12 176 Z"/>
+    <path d="M226 178 C238 170 238 156 230 150 C220 156 218 170 226 178 Z"/>
+  </g>
+  <!-- tail -->
+  <path d="M146 182 C188 178 214 142 206 102 C200 72 216 52 200 30 C186 12 154 16 148 36 C166 30 182 42 178 58 C174 76 164 94 168 118 C172 142 158 160 136 164 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="none" stroke="#000" stroke-width="3" stroke-linecap="round">
+    <path d="M190 64 l10 -6 M192 90 l12 -4 M190 118 l14 0 M180 146 l12 4 M164 34 l6 -10"/>
+  </g>
+  <!-- hind foot -->
+  <ellipse cx="114" cy="194" rx="24" ry="8" fill="#f00" stroke="#000" stroke-width="4"/>
+  <!-- body -->
+  <path d="M100 190 C82 166 82 128 102 108 C118 94 144 102 152 126 C160 152 158 178 146 192 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M104 188 C90 164 90 130 100 106 C108 104 114 106 116 112 C110 134 114 166 120 188 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M128 168 C140 172 148 166 150 156" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <!-- acorn -->
+  <path d="M68 116 C66 134 74 146 82 148 C90 146 98 134 96 116 Z" fill="#ff0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M64 118 C62 104 72 98 82 98 C92 98 102 104 100 118 Z" fill="#000"/>
+  <path d="M70 108 l6 6 M78 104 l8 8 M88 104 l6 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M82 98 L84 90" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <path d="M74 120 C74 128 76 134 80 138" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <!-- paws holding the acorn -->
+  <path d="M118 128 C110 128 102 128 96 128" fill="none" stroke="#000" stroke-width="16" stroke-linecap="round"/>
+  <path d="M118 128 C110 128 102 128 96 128" fill="none" stroke="#f00" stroke-width="8" stroke-linecap="round"/>
+  <path d="M100 120 C92 118 88 124 90 130 C92 136 100 138 104 134" fill="#f00" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M91 124 h5 M91 130 h5" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- ear -->
+  <path d="M104 60 L114 30 L126 64 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M110 40 L114 28 L118 40 Z" fill="#000"/>
+  <!-- head -->
+  <path d="M130 76 C130 56 112 50 98 54 C84 58 76 70 70 84 C68 94 76 100 88 100 C100 106 124 104 130 92 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M76 86 Q80 90 86 88" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="98" cy="72" r="6" fill="#000"/>
+  <circle cx="100" cy="70" r="2" fill="#fff"/>
+  <circle cx="72" cy="84" r="3.5" fill="#000"/>
+  <path d="M76 78 L60 74 M76 82 L60 84" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

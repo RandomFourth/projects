@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- blood moon -->
+  <circle cx="168" cy="62" r="50" fill="#f00"/>
+  <!-- graveyard -->
+  <path d="M0 186 Q60 172 120 180 T240 176 V224 H0 Z" fill="#000"/>
+  <path d="M186 182 v-36 a14 14 0 0 1 28 0 v36 z" fill="#000"/>
+  <path d="M197 152 h6 v8 h7 v6 h-7 v12 h-6 v-12 h-7 v-6 h7 z" fill="#fff"/>
+  <path d="M10 188 v-26 a11 11 0 0 1 22 0 v26 z" fill="#000"/>
+  <path d="M30 186 l4 -34 l6 2 l-3 33 z" fill="#000"/>
+  <!-- torso -->
+  <path d="M74 224 C74 178 88 132 120 126 C152 130 168 178 170 224 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- shirt tears -->
+  <path d="M96 224 l6 -22 l5 12 l6 -18 l4 28 z" fill="#000"/>
+  <path d="M138 170 l8 10 l-4 4 l10 8 l-12 -4 l2 -6 z" fill="#000"/>
+  <path d="M150 224 l4 -16 l6 16 z" fill="#000"/>
+  <!-- neck -->
+  <path d="M108 118 v14 h22 v-14 z" fill="#ff0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- far arm -->
+  <path d="M100 144 C80 138 58 128 40 120" fill="none" stroke="#000" stroke-width="22" stroke-linecap="round"/>
+  <path d="M100 144 C80 138 58 128 40 120" fill="none" stroke="#ff0" stroke-width="14" stroke-linecap="round"/>
+  <g stroke-linecap="round" fill="none">
+    <path d="M38 118 l-16 -4 M36 122 l-17 3 M38 126 l-13 9" stroke="#000" stroke-width="10"/>
+    <path d="M38 118 l-16 -4 M36 122 l-17 3 M38 126 l-13 9" stroke="#ff0" stroke-width="4"/>
+  </g>
+  <!-- near arm with torn sleeve -->
+  <path d="M138 150 C112 156 86 156 58 150" fill="none" stroke="#000" stroke-width="24" stroke-linecap="round"/>
+  <path d="M138 150 C112 156 86 156 58 150" fill="none" stroke="#ff0" stroke-width="16" stroke-linecap="round"/>
+  <path d="M150 136 C136 138 122 140 112 144 l4 8 l6 -4 l4 10 l6 -8 l6 8 l4 -10 l10 2 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M78 150 l8 -1 M70 156 l6 0" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <g stroke-linecap="round" fill="none">
+    <path d="M56 146 l-18 -6 M54 151 l-20 1 M56 156 l-16 8" stroke="#000" stroke-width="10"/>
+    <path d="M56 146 l-18 -6 M54 151 l-20 1 M56 156 l-16 8" stroke="#ff0" stroke-width="4"/>
+  </g>
+  <!-- head -->
+  <path d="M90 72 C88 42 140 34 148 64 C153 84 148 106 134 116 C120 124 98 118 94 102 C90 94 90 84 90 72 Z" fill="#ff0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- hair -->
+  <path d="M90 66 C92 44 116 36 136 42 C146 46 150 56 150 64 l-8 -6 l-4 8 l-6 -10 l-6 8 l-4 -10 l-8 8 l-4 -8 l-6 10 l-4 -6 z" fill="#000"/>
+  <!-- stitched scar -->
+  <path d="M118 66 L140 84" stroke="#000" stroke-width="3"/>
+  <path d="M122 64 l-4 8 M128 69 l-4 8 M134 74 l-4 8" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="106" cy="80" r="8" fill="#fff" stroke="#000" stroke-width="3"/>
+  <circle cx="104" cy="81" r="3" fill="#000"/>
+  <circle cx="132" cy="88" r="8" fill="#000"/>
+  <circle cx="132" cy="88" r="2.5" fill="#f00"/>
+  <!-- mouth -->
+  <path d="M100 102 C108 98 120 100 128 104 L124 112 C116 110 108 110 102 110 Z" fill="#000"/>
+  <path d="M104 103 l2 5 l3 -5 l3 5 l3 -4 l3 5 l3 -4" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+</svg>

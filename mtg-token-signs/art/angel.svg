@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- red glory rays -->
+  <circle cx="120" cy="64" r="100" fill="none" stroke="#f00" stroke-width="200" stroke-dasharray="26.18 26.18"/>
+  <!-- wings, feathers hanging down -->
+  <g fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round">
+    <path d="M108 92 C96 60 64 28 24 16 C26 40 28 60 26 84 C28 98 38 102 42 92 C42 106 52 112 58 102 C60 116 70 120 76 110 C80 122 92 122 96 112 C100 110 104 108 108 104 Z"/>
+    <path d="M132 92 C144 60 176 28 216 16 C214 40 212 60 214 84 C212 98 202 102 198 92 C198 106 188 112 182 102 C180 116 170 120 164 110 C160 122 148 122 144 112 C140 110 136 108 132 104 Z"/>
+  </g>
+  <g fill="none" stroke="#000" stroke-width="3" stroke-linecap="round">
+    <path d="M42 92 C42 76 42 58 40 40"/>
+    <path d="M58 102 C60 84 60 66 58 50"/>
+    <path d="M76 110 C78 94 80 80 78 64"/>
+    <path d="M198 92 C198 76 198 58 200 40"/>
+    <path d="M182 102 C180 84 180 66 182 50"/>
+    <path d="M164 110 C162 94 160 80 162 64"/>
+  </g>
+  <!-- robe -->
+  <path d="M96 84 C104 78 136 78 144 84 C148 110 150 140 156 170 C158 186 160 200 162 212 H78 C80 200 82 186 84 170 C90 140 92 110 96 84 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M102 150 C100 170 98 190 96 210 M138 150 C140 170 142 190 144 210" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M93 128 H147 L148 137 H92 Z" fill="#ff0" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- sword held point down -->
+  <path d="M114 122 H126 V176 L120 190 L114 176 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M120 126 V174" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="116" y="96" width="8" height="20" fill="#000"/>
+  <rect x="98" y="114" width="44" height="9" rx="3" fill="#ff0" stroke="#000" stroke-width="3"/>
+  <circle cx="120" cy="94" r="5" fill="#ff0" stroke="#000" stroke-width="3"/>
+  <!-- arms -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M100 88 L114 106 M140 88 L126 106" stroke="#000" stroke-width="18"/>
+    <path d="M100 88 L114 106 M140 88 L126 106" stroke="#fff" stroke-width="10"/>
+  </g>
+  <circle cx="115" cy="106" r="6" fill="#fff" stroke="#000" stroke-width="3"/>
+  <circle cx="125" cy="106" r="6" fill="#fff" stroke="#000" stroke-width="3"/>
+  <!-- head and halo -->
+  <circle cx="120" cy="60" r="16" fill="#fff" stroke="#000" stroke-width="4"/>
+  <path d="M103 64 C99 41 141 41 137 64 L133 56 C125 50 115 50 107 56 Z" fill="#ff0" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110 64 q3.5 3.5 7 0 M123 64 q3.5 3.5 7 0" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M116 71 q4 2.5 8 0" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="120" cy="32" rx="22" ry="7" fill="none" stroke="#000" stroke-width="10"/>
+  <ellipse cx="120" cy="32" rx="22" ry="7" fill="none" stroke="#ff0" stroke-width="4"/>
+  <!-- clouds -->
+  <path d="M-10 224 V196 C0 180 24 180 34 192 C42 176 68 176 76 190 C86 176 110 178 114 194 C122 178 148 178 154 192 C162 178 186 178 192 192 C200 178 226 180 232 194 C240 190 250 192 250 192 V224 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+</svg>

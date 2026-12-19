@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- heraldic red field -->
+  <rect width="240" height="224" fill="#f00"/>
+  <!-- sword, raised -->
+  <path d="M181 122 V30 L187 14 L193 30 V122 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M187 32 V116" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="170" y="118" width="34" height="8" rx="3" fill="#ff0" stroke="#000" stroke-width="3"/>
+  <rect x="183" y="126" width="8" height="22" fill="#000"/>
+  <circle cx="187" cy="152" r="6" fill="#ff0" stroke="#000" stroke-width="3"/>
+  <!-- body in plate -->
+  <path d="M44 224 C44 168 56 138 84 128 C96 124 120 124 132 128 C160 138 172 168 172 224 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="none" stroke="#000" stroke-width="3" stroke-linecap="round">
+    <path d="M110 134 V224"/>
+    <path d="M114 196 C130 192 148 194 168 202"/>
+    <path d="M114 210 C130 206 150 208 170 216"/>
+  </g>
+  <!-- gorget -->
+  <path d="M88 108 H128 L134 132 H82 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M85 121 H131" stroke="#000" stroke-width="3"/>
+  <!-- plume -->
+  <path d="M104 50 C96 30 76 20 50 22 C60 28 64 34 62 42 C52 40 42 44 36 54 C50 54 58 58 62 66 C70 60 84 56 98 60 Z" fill="#ff0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M100 54 C88 42 72 34 56 30 M96 58 C84 52 68 50 50 52" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- great helm -->
+  <path d="M82 62 C82 44 134 44 134 62 V108 C134 118 82 118 82 108 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="84" y="75" width="48" height="9" fill="#000"/>
+  <rect x="104" y="48" width="8" height="66" fill="#ff0" stroke="#000" stroke-width="2.5"/>
+  <g fill="#000">
+    <circle cx="120" cy="96" r="2.7"/><circle cx="127" cy="96" r="2.7"/>
+    <circle cx="120" cy="104" r="2.7"/><circle cx="127" cy="104" r="2.7"/>
+    <circle cx="89" cy="96" r="2.7"/><circle cx="96" cy="96" r="2.7"/>
+    <circle cx="89" cy="104" r="2.7"/><circle cx="96" cy="104" r="2.7"/>
+  </g>
+  <!-- sword arm with pauldron -->
+  <path d="M152 148 L170 176 L186 142" fill="none" stroke="#000" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M152 148 L170 176 L186 142" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164 172 L176 178" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <path d="M126 134 C146 124 170 134 174 160 C162 154 146 152 132 156 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M136 140 C150 136 162 142 166 152" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="187" cy="137" r="11" fill="#fff" stroke="#000" stroke-width="4"/>
+  <!-- heater shield -->
+  <clipPath id="knight-shield"><path d="M34 132 H108 V160 C108 190 88 206 71 214 C54 206 34 190 34 160 Z"/></clipPath>
+  <g clip-path="url(#knight-shield)">
+    <rect x="30" y="128" width="82" height="90" fill="#ff0"/>
+    <path d="M30 188 L71 152 L112 188 V204 L71 168 L30 204 Z" fill="#000"/>
+    <circle cx="52" cy="148" r="7" fill="#f00" stroke="#000" stroke-width="2.5"/>
+    <circle cx="90" cy="148" r="7" fill="#f00" stroke="#000" stroke-width="2.5"/>
+  </g>
+  <path d="M34 132 H108 V160 C108 190 88 206 71 214 C54 206 34 190 34 160 Z" fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+</svg>

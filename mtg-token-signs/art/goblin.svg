@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- cave: stalactites above, rocky floor below -->
+  <path d="M0 0 H240 V22 L226 30 L218 56 L208 28 L192 36 L180 70 L170 32 L150 26 L140 44 L130 24 L100 26 L90 50 L80 28 L62 34 L52 66 L42 30 L24 34 L14 52 L0 30 Z" fill="#000"/>
+  <path d="M0 200 L22 192 L44 198 L70 190 L98 196 L130 190 L160 196 L190 188 L218 196 L240 192 V224 H0 Z" fill="#000"/>
+  <!-- torch -->
+  <path d="M188 120 L196 52" stroke="#000" stroke-width="12" stroke-linecap="round"/>
+  <path d="M188 120 L196 52" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M186 62 h20 l-2 10 h-16 z" fill="#000"/>
+  <path d="M196 58 C180 52 176 36 186 22 C186 32 192 34 194 28 C192 18 198 10 206 6 C204 18 214 24 212 36 C216 34 216 28 216 26 C222 40 214 54 196 58 Z" fill="#ff0" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M197 52 C190 48 190 40 194 34 C196 40 200 40 200 36 C204 40 206 48 197 52 Z" fill="#f00"/>
+  <!-- body: ragged tunic -->
+  <path d="M70 224 C70 186 84 160 120 156 C156 160 170 186 170 224 Z" fill="#000" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M96 172 l6 10 l6 -10 l6 10 l6 -10 l6 10 l6 -10 l6 10" fill="none" stroke="#ff0" stroke-width="3" stroke-linejoin="round"/>
+  <!-- torch arm -->
+  <path d="M152 170 C170 164 182 140 188 118" fill="none" stroke="#000" stroke-width="20" stroke-linecap="round"/>
+  <path d="M152 170 C170 164 182 140 188 118" fill="none" stroke="#f00" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="189" cy="116" r="11" fill="#f00" stroke="#000" stroke-width="4"/>
+  <!-- ears -->
+  <path d="M90 94 L26 64 L40 80 L30 84 L88 118 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 94 L214 64 L200 80 L210 84 L152 118 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M80 100 L46 78 M160 100 L194 78" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <!-- dagger arm -->
+  <path d="M88 172 C70 172 58 160 54 146" fill="none" stroke="#000" stroke-width="20" stroke-linecap="round"/>
+  <path d="M88 172 C70 172 58 160 54 146" fill="none" stroke="#f00" stroke-width="12" stroke-linecap="round"/>
+  <path d="M46 136 C36 122 30 102 34 80 L42 88 L46 80 L52 90 L58 84 C64 102 66 120 62 136 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M50 130 C48 116 46 104 46 94" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M40 138 H68" stroke="#000" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="54" cy="144" r="11" fill="#f00" stroke="#000" stroke-width="4"/>
+  <!-- head -->
+  <path d="M86 96 C86 70 100 58 120 58 C140 58 154 70 154 96 C154 126 142 156 120 160 C98 156 86 126 86 96 Z" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- scalp tufts -->
+  <path d="M100 64 L96 48 L108 60 L114 42 L120 58 L130 44 L130 60 L144 52 L138 66 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- angry brows -->
+  <path d="M96 86 L116 96 M144 86 L124 96" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+  <!-- eyes -->
+  <path d="M98 98 C104 94 112 96 116 102 C110 106 102 104 98 98 Z" fill="#ff0" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M142 98 C136 94 128 96 124 102 C130 106 138 104 142 98 Z" fill="#ff0" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M108 97 v8 M132 97 v8" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <!-- hooked nose -->
+  <path d="M120 100 C126 110 132 118 126 124 C122 126 116 124 114 120" fill="#f00" stroke="#000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- grin -->
+  <path d="M96 128 C106 136 134 136 144 128 C142 144 132 152 120 152 C108 152 98 144 96 128 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M100 131 L104 139 L108 133 L112 141 L116 134 L120 142 L124 134 L128 141 L132 133 L136 139 L140 131 Z" fill="#fff" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

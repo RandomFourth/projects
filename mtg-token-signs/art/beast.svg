@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 224">
+  <rect width="240" height="224" fill="#fff"/>
+  <!-- yellow sky over a red pine forest -->
+  <rect x="0" y="0" width="240" height="176" fill="#ff0"/>
+  <path d="M0 176 V120 L10 96 L4 98 L14 72 L24 98 L18 96 L28 120 L34 104 L28 106 L40 80 L52 106 L46 104 L54 124
+           L186 124 L194 104 L188 106 L200 80 L212 106 L206 104 L214 120 L222 96 L216 98 L226 72 L236 98 L230 96 L240 120 V176 Z" fill="#f00" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- ground -->
+  <path d="M0 176 H240 V224 H0 Z" fill="#fff"/>
+  <path d="M0 176 H240" stroke="#000" stroke-width="4"/>
+  <g stroke="#000" stroke-width="3" stroke-linecap="round">
+    <path d="M14 204 l-4 -10 M18 204 v-12 M22 204 l4 -10"/>
+    <path d="M216 208 l-4 -10 M220 208 v-12 M224 208 l4 -10"/>
+    <path d="M34 214 l-3 -8 M37 214 v-9 M40 214 l3 -8"/>
+  </g>
+  <!-- hind legs, set back -->
+  <g fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round">
+    <path d="M46 170 H70 L68 200 L72 206 H42 L48 200 Z"/>
+    <path d="M170 170 H194 L192 200 L198 206 H168 L172 200 Z"/>
+  </g>
+  <path d="M57 199 V207 M183 199 V207" stroke="#fff" stroke-width="2.5"/>
+  <!-- hulking body -->
+  <path d="M34 176 C30 142 62 112 120 106 C178 112 210 142 206 176 C196 184 178 186 166 180 L74 180 C62 186 44 184 34 176 Z" fill="#000" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <!-- forelegs and hooves -->
+  <g fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round">
+    <path d="M82 160 C80 176 84 190 86 200 L80 212 H118 L114 200 C116 188 118 174 114 160 Z"/>
+    <path d="M126 160 C122 174 124 188 126 200 L122 212 H160 L154 200 C156 190 160 176 158 160 Z"/>
+  </g>
+  <path d="M99 202 V212 M141 202 V212" stroke="#fff" stroke-width="3"/>
+  <!-- shaggy fur strokes -->
+  <g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M48 156 l12 -8 M64 138 l10 -8 M52 170 l12 -6 M192 156 l-12 -8 M176 138 l-10 -8 M188 170 l-12 -6"/>
+  </g>
+  <!-- horns -->
+  <path d="M96 64 C76 68 54 60 44 26 C40 58 56 84 92 86 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M144 64 C164 68 186 60 196 26 C200 58 184 84 148 86 Z" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M44 48 L58 46 M54 66 L64 58 M196 48 L182 46 M186 66 L176 58" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <!-- bristly crest -->
+  <path d="M88 70 L84 50 L96 60 L100 38 L110 54 L120 32 L130 54 L140 38 L144 60 L156 50 L152 70 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+  <!-- head -->
+  <path d="M84 90 C84 70 100 60 120 60 C140 60 156 70 156 90 C156 116 148 146 120 158 C92 146 84 116 84 90 Z" fill="#000" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <!-- angry eyes -->
+  <path d="M96 92 L114 102 L98 104 Z" fill="#f00" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M144 92 L126 102 L142 104 Z" fill="#f00" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- tusks -->
+  <path d="M108 146 C90 144 78 130 80 108 C88 120 96 128 110 134 Z" fill="#fff" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M132 146 C150 144 162 130 160 108 C152 120 144 128 130 134 Z" fill="#fff" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- snout -->
+  <ellipse cx="120" cy="134" rx="22" ry="15" fill="#f00" stroke="#000" stroke-width="4"/>
+  <ellipse cx="112" cy="134" rx="4" ry="6" fill="#000"/>
+  <ellipse cx="128" cy="134" rx="4" ry="6" fill="#000"/>
+</svg>
